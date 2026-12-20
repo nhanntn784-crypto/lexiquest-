@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lexiquest-offline-v17-0';
+const CACHE_NAME = 'lexiquest-offline-v17-1';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
