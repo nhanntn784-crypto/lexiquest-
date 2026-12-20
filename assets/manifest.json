@@ -1,0 +1,354 @@
+{
+  "project": "LEXIQUEST",
+  "version": "1.0.0",
+  "palette": {
+    "obsidian_black": "#111116",
+    "charcoal": "#201F27",
+    "antique_gold": "#C7A76C",
+    "deep_crimson": "#8F2638",
+    "blood_red": "#B83E4C",
+    "arcane_purple": "#7253A6",
+    "pale_ivory": "#E8DDC7"
+  },
+  "rarity_colors": {
+    "common": "#8A8D96",
+    "uncommon": "#2E8B57",
+    "rare": "#2D68C4",
+    "epic": "#7253A6",
+    "legendary": "#C7A76C"
+  },
+  "assets": [
+    {
+      "id": "vaelen_full_body",
+      "png": "assets/characters/player/vaelen_full_body.png",
+      "webp": "assets/characters/player/vaelen_full_body.webp",
+      "width": 896,
+      "height": 1200,
+      "transparent": true,
+      "category": "player",
+      "type": "illustration"
+    },
+    {
+      "id": "vaelen_portrait",
+      "png": "assets/characters/player/vaelen_portrait.png",
+      "webp": "assets/characters/player/vaelen_portrait.webp",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "category": "player",
+      "type": "portrait"
+    },
+    {
+      "id": "vaelen_idle_4x1",
+      "png": "assets/spritesheets/player/vaelen_idle_4x1.png",
+      "webp": "assets/spritesheets/player/vaelen_idle_4x1.webp",
+      "width": 2064,
+      "height": 512,
+      "transparent": true,
+      "cols": 4,
+      "rows": 1,
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "frameWidth": 516,
+      "frameHeight": 512
+    },
+    {
+      "id": "vaelen_attack_3x2",
+      "png": "assets/spritesheets/player/vaelen_attack_3x2.png",
+      "webp": "assets/spritesheets/player/vaelen_attack_3x2.webp",
+      "width": 1264,
+      "height": 848,
+      "transparent": true,
+      "cols": 3,
+      "rows": 2,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "frameWidth": 421,
+      "frameHeight": 424
+    },
+    {
+      "id": "vaelen_hit_3x1",
+      "png": "assets/spritesheets/player/vaelen_hit_3x1.png",
+      "webp": "assets/spritesheets/player/vaelen_hit_3x1.webp",
+      "width": 1584,
+      "height": 672,
+      "transparent": true,
+      "cols": 3,
+      "rows": 1,
+      "frames": 3,
+      "fps": 10,
+      "loop": false,
+      "frameWidth": 528,
+      "frameHeight": 672
+    },
+    {
+      "id": "vaelen_death_3x2",
+      "png": "assets/spritesheets/player/vaelen_death_3x2.png",
+      "webp": "assets/spritesheets/player/vaelen_death_3x2.webp",
+      "width": 1264,
+      "height": 848,
+      "transparent": true,
+      "cols": 3,
+      "rows": 2,
+      "frames": 6,
+      "fps": 8,
+      "loop": false,
+      "frameWidth": 421,
+      "frameHeight": 424
+    },
+    {
+      "id": "vaelen_victory_4x1",
+      "png": "assets/spritesheets/player/vaelen_victory_4x1.png",
+      "webp": "assets/spritesheets/player/vaelen_victory_4x1.webp",
+      "width": 2064,
+      "height": 512,
+      "transparent": true,
+      "cols": 4,
+      "rows": 1,
+      "frames": 4,
+      "fps": 6,
+      "loop": false,
+      "frameWidth": 516,
+      "frameHeight": 512
+    },
+    {
+      "id": "shadow_creature",
+      "png": "assets/characters/monsters/shadow_creature.png",
+      "webp": "assets/characters/monsters/shadow_creature.webp",
+      "width": 896,
+      "height": 1200,
+      "transparent": true,
+      "tier": "normal"
+    },
+    {
+      "id": "cursed_skeleton",
+      "png": "assets/characters/monsters/cursed_skeleton.png",
+      "webp": "assets/characters/monsters/cursed_skeleton.webp",
+      "width": 896,
+      "height": 1200,
+      "transparent": true,
+      "tier": "normal"
+    },
+    {
+      "id": "forest_abomination",
+      "png": "assets/characters/monsters/forest_abomination.png",
+      "webp": "assets/characters/monsters/forest_abomination.webp",
+      "width": 896,
+      "height": 1200,
+      "transparent": true,
+      "tier": "normal"
+    },
+    {
+      "id": "dungeon_guardian",
+      "png": "assets/characters/monsters/dungeon_guardian.png",
+      "webp": "assets/characters/monsters/dungeon_guardian.webp",
+      "width": 896,
+      "height": 1200,
+      "transparent": true,
+      "tier": "normal"
+    },
+    {
+      "id": "dark_knight",
+      "png": "assets/characters/monsters/dark_knight.png",
+      "webp": "assets/characters/monsters/dark_knight.webp",
+      "width": 896,
+      "height": 1200,
+      "transparent": true,
+      "tier": "normal"
+    },
+    {
+      "id": "elite_crimson_inquisitor",
+      "png": "assets/characters/monsters/elite_crimson_inquisitor.png",
+      "webp": "assets/characters/monsters/elite_crimson_inquisitor.webp",
+      "width": 896,
+      "height": 1200,
+      "transparent": true,
+      "tier": "elite"
+    },
+    {
+      "id": "elite_abyssal_archivist",
+      "png": "assets/characters/monsters/elite_abyssal_archivist.png",
+      "webp": "assets/characters/monsters/elite_abyssal_archivist.webp",
+      "width": 896,
+      "height": 1200,
+      "transparent": true,
+      "tier": "elite"
+    },
+    {
+      "id": "cursed_skeleton_idle_4x1",
+      "png": "assets/spritesheets/monsters/cursed_skeleton_idle_4x1.png",
+      "webp": "assets/spritesheets/monsters/cursed_skeleton_idle_4x1.webp",
+      "width": 2064,
+      "height": 512,
+      "transparent": true,
+      "cols": 4,
+      "rows": 1,
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "frameWidth": 516,
+      "frameHeight": 512
+    },
+    {
+      "id": "malakor_phase1",
+      "png": "assets/characters/bosses/malakor_phase1.png",
+      "webp": "assets/characters/bosses/malakor_phase1.webp",
+      "width": 896,
+      "height": 1200,
+      "transparent": true,
+      "phase": 1
+    },
+    {
+      "id": "malakor_phase2",
+      "png": "assets/characters/bosses/malakor_phase2.png",
+      "webp": "assets/characters/bosses/malakor_phase2.webp",
+      "width": 896,
+      "height": 1200,
+      "transparent": true,
+      "phase": 2
+    },
+    {
+      "id": "malakor_phase3",
+      "png": "assets/characters/bosses/malakor_phase3.png",
+      "webp": "assets/characters/bosses/malakor_phase3.webp",
+      "width": 896,
+      "height": 1200,
+      "transparent": true,
+      "phase": 3
+    },
+    {
+      "id": "malakor_phase1_idle_4x1",
+      "png": "assets/spritesheets/bosses/malakor_phase1_idle_4x1.png",
+      "webp": "assets/spritesheets/bosses/malakor_phase1_idle_4x1.webp",
+      "width": 2064,
+      "height": 512,
+      "transparent": true,
+      "cols": 4,
+      "rows": 1,
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "frameWidth": 516,
+      "frameHeight": 512
+    },
+    {
+      "id": "legendary_runic_sword",
+      "png": "assets/items/weapons/legendary_runic_sword.png",
+      "webp": "assets/items/weapons/legendary_runic_sword.webp",
+      "width": 1024,
+      "height": 1024,
+      "transparent": true,
+      "rarity": "legendary",
+      "slot": "weapon"
+    },
+    {
+      "id": "legendary_obsidian_cuirass",
+      "png": "assets/items/armor/legendary_obsidian_cuirass.png",
+      "webp": "assets/items/armor/legendary_obsidian_cuirass.webp",
+      "width": 1024,
+      "height": 1024,
+      "transparent": true,
+      "rarity": "legendary",
+      "slot": "armor"
+    },
+    {
+      "id": "blood_amulet_card",
+      "png": "assets/items/accessories/blood_amulet_card.png",
+      "webp": "assets/items/accessories/blood_amulet_card.webp",
+      "width": 1024,
+      "height": 1024,
+      "transparent": true,
+      "rarity": "epic",
+      "slot": "accessory"
+    },
+    {
+      "id": "greater_health_potion_card",
+      "png": "assets/items/potions/greater_health_potion_card.png",
+      "webp": "assets/items/potions/greater_health_potion_card.webp",
+      "width": 1024,
+      "height": 1024,
+      "transparent": true,
+      "rarity": "rare",
+      "slot": "consumable"
+    },
+    {
+      "id": "dungeon_battle_bg",
+      "png": "assets/backgrounds/dungeon_battle_bg.png",
+      "webp": "assets/backgrounds/dungeon_battle_bg.webp",
+      "width": 1376,
+      "height": 768,
+      "transparent": false,
+      "scene": "dungeon_battle"
+    },
+    {
+      "id": "boss_arena_bg",
+      "png": "assets/backgrounds/boss_arena_bg.png",
+      "webp": "assets/backgrounds/boss_arena_bg.webp",
+      "width": 1376,
+      "height": 768,
+      "transparent": false,
+      "scene": "boss_arena"
+    },
+    {
+      "id": "vfx_sword_slash",
+      "png": "assets/effects/vfx_sword_slash.png",
+      "webp": "assets/effects/vfx_sword_slash.webp",
+      "width": 1024,
+      "height": 1024,
+      "transparent": true,
+      "blend": "screen_or_additive"
+    },
+    {
+      "id": "equipment_card_frame_legendary",
+      "png": "assets/cards/legendary/equipment_card_frame_legendary.png",
+      "webp": "assets/cards/legendary/equipment_card_frame_legendary.webp",
+      "width": 848,
+      "height": 1264,
+      "transparent": true,
+      "rarity": "legendary",
+      "type": "card_frame"
+    },
+    {
+      "id": "equipment_card_frame_common",
+      "png": "assets/cards/common/equipment_card_frame_common.png",
+      "webp": "assets/cards/common/equipment_card_frame_common.webp",
+      "width": 848,
+      "height": 1264,
+      "transparent": true,
+      "rarity": "common",
+      "type": "card_frame"
+    },
+    {
+      "id": "equipment_card_frame_uncommon",
+      "png": "assets/cards/uncommon/equipment_card_frame_uncommon.png",
+      "webp": "assets/cards/uncommon/equipment_card_frame_uncommon.webp",
+      "width": 848,
+      "height": 1264,
+      "transparent": true,
+      "rarity": "uncommon",
+      "type": "card_frame"
+    },
+    {
+      "id": "equipment_card_frame_rare",
+      "png": "assets/cards/rare/equipment_card_frame_rare.png",
+      "webp": "assets/cards/rare/equipment_card_frame_rare.webp",
+      "width": 848,
+      "height": 1264,
+      "transparent": true,
+      "rarity": "rare",
+      "type": "card_frame"
+    },
+    {
+      "id": "equipment_card_frame_epic",
+      "png": "assets/cards/epic/equipment_card_frame_epic.png",
+      "webp": "assets/cards/epic/equipment_card_frame_epic.webp",
+      "width": 848,
+      "height": 1264,
+      "transparent": true,
+      "rarity": "epic",
+      "type": "card_frame"
+    }
+  ]
+}
